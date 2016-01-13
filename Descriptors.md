@@ -1,7 +1,7 @@
-*About Miranda: 
-+Loud
-+Energetic
-+Assertive
-+Bright
+<ul>About Miranda: 
+<li>Loud</li>
+<li>Energetic</li>
+<li>Assertive</li>
+<li>Bright </ul>
 
 
