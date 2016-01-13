@@ -1,7 +1,7 @@
-About Miranda: 
-Loud
-Energetic
-Assertive
-Bright
+*About Miranda: 
++Loud
++Energetic
++Assertive
++Bright
 
 
