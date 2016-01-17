@@ -9,6 +9,10 @@
 <li>Kind-hearted</li>
 <li>Busy</li>
 <li>Euphoric</li>
+<li>Leader</li>
+<li>Caring</li>
+<li>Adventurous</li>
+<li>Problem Solver</li>
 <li></li>
 <li></li>
 <li></li>
@@ -31,9 +35,6 @@
 <li></li>
 <li></li>
 <li></li>
-<li></li>
-<li></li>
-<li></li><li></li>
 <li></li>
 <li></li>
 <li></li>
